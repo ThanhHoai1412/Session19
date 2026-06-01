@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.bg {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(#54d3c5, #4b86e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-box {
+    width: 460px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 6px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.input-box {
+    display: flex;
+    gap: 6px;
+}
+
+#todoInput {
+    flex: 1;
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#addBtn {
+    width: 55px;
+    font-size: 35px;
+    background-color: #9b5de5;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+li {
+    background-color: #eee;
+    padding: 14px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.actions button {
+    border: none;
+    color: white;
+    padding: 8px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.editBtn {
+    background-color: orange;
+}
+
+.deleteBtn {
+    background-color: #f44336;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+}
+
+#clearBtn {
+    background-color: #9b5de5;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}

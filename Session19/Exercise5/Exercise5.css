@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #2b184a;
+    color: white;
+}
+
+.container {
+    width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#openModalBtn {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 28px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#bookmarkList {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.bookmark {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    width: 280px;
+    position: relative;
+    border-radius: 5px;
+}
+
+.bookmark a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.deleteBtn {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    color: white;
+    font-size: 22px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    width: 500px;
+    background-color: white;
+    color: black;
+    margin: 180px auto;
+    border-radius: 3px;
+}
+
+.modal-header {
+    background-color: #7e57c2;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    margin: 0;
+}
+
+#closeBtn {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+label {
+    display: block;
+    margin: 15px 20px 5px;
+    color: #7e57c2;
+    font-weight: bold;
+}
+
+input {
+    width: calc(100% - 40px);
+    margin: 0 20px;
+    padding: 10px;
+    border: 2px solid #b39ddb;
+    border-radius: 4px;
+}
+
+#saveBtn {
+    margin: 20px;
+    background-color: #7e57c2;
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 4px;
+    cursor: pointer;
+}

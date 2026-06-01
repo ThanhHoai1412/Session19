@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bookmark App</title>
+    <link rel="stylesheet" href="Exercise5.css">
+</head>
+<body>
+
+    <div class="container">
+        <button id="openModalBtn">ADD BOOKMARK</button>
+
+        <div id="bookmarkList"></div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add Bookmark</h2>
+                <span id="closeBtn">×</span>
+            </div>
+
+            <label>Website Name</label>
+            <input type="text" id="siteName">
+
+            <label>Website URL</label>
+            <input type="text" id="siteUrl">
+
+            <button id="saveBtn">Save</button>
+        </div>
+    </div>
+
+    <script src="Exercise5.js"></script>
+</body>
+</html>
